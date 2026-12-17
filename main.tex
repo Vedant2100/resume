@@ -127,11 +127,11 @@
 \begin{center}
     {\Huge \textbf{Vedant Borkute}} \\[6pt]
     \small
-    \raisebox{-0.1\height}\faPhone\ +1 951-823-2856 \quad
-    \href{mailto:2711vedant@gmail.com}{\raisebox{-0.2\height}\faEnvelope\ \uline{2711vedant@gmail.com}} \quad
-    \href{mailto:vbork001@ucr.edu}{\raisebox{-0.2\height}\faGlobe\ \uline{vbork001@ucr.edu}} \quad
-    \href{https://github.com/Vedant2100}{\raisebox{-0.2\height}\faGithub\ \uline{Vedant2100}} \quad
-    \href{https://www.linkedin.com/in/vedant-b-1290a51a6/}{\raisebox{-0.2\height}\faLinkedin\ \uline{vedant-borkute}}
+    \href{tel:+19518232856}{\faPhone\enspace +1 951-823-2856} \quad
+    \href{mailto:2711vedant@gmail.com}{\faEnvelope\enspace \uline{2711vedant@gmail.com}} \quad
+    \href{mailto:vbork001@ucr.edu}{\faEnvelope\enspace \uline{vbork001@ucr.edu}} \quad
+    \href{https://github.com/Vedant2100}{\faGithub\enspace \uline{Vedant2100}} \quad
+    \href{https://www.linkedin.com/in/vedant-b-1290a51a6/}{\faLinkedin\enspace \uline{vedant-borkute}}
 \end{center}
 
 %-----------EDUCATION-----------
@@ -156,11 +156,11 @@
   \textit{CompFly AI} & \textit{San Francisco, CA} \\
 \end{tabular*}\vspace{-7pt}
 \resumeItemListStart
-\resumeItem{Designed and built a reproducible benchmark harness for CompFly AI's \textbf{governance controls}, spanning AgentDojo prompt-injection attacks and ToolEmu high-stakes tool-use scenarios; operationalized expected-achievement criteria as action controls.}
+\resumeItem{Designed and built an extensible \textbf{LLM agent evaluation system} for CompFly AI's \textbf{agent governance controls}, spanning AgentDojo prompt-injection attacks and ToolEmu high-stakes tool-use scenarios. Turned expected-achievement criteria into controls on the actions agents attempted.}
 \vspace{-3pt}
-\resumeItem{Optimized a prompt-injection detection pipeline by benchmarking lightweight \textbf{transformer-based sequence classifiers}; tuned chunking, window/stride settings, heuristic rules, and parallel OR ensembles, then published findings in a technical blog.}
+\resumeItem{Optimized an \textbf{indirect prompt-injection detection} pipeline on AgentDojo tool-call responses by benchmarking lightweight transformer classifiers and tuning chunking, window and stride settings, heuristics, and OR ensembles. Diagnosed a high-precision, low-recall failure mode and published findings in a technical blog.}
 \vspace{-3pt}
-\resumeItem{Extended and maintained \textbf{OpenTelemetry} instrumentation across agent orchestration, LLM inference, and tool-execution paths, enabling trace-level analysis of agent turns, tool calls, sub-agent handoffs, token usage, and cost.}
+\resumeItem{Extended and maintained \textbf{agent observability} instrumentation with \textbf{OpenTelemetry} across agent orchestration, LLM inference, and tool execution for trace-level analysis of tool calls, sub-agent handoffs, token usage, and cost.}
 \resumeItemListEnd
 \vspace{2pt}
 \noindent\begin{tabular*}{\textwidth}{@{\extracolsep{\fill}} l r}
@@ -170,42 +170,45 @@
 
 \vspace{-5pt}
 \resumeItemListStart
-\resumeItem{Implemented and benchmarked statistical models (SARIMA, VAR, Facebook Prophet) and deep learning models (LSTMs, Temporal Convolutional Networks) for pharmaceutical supply chain demand forecasting, achieving a \textbf{90\% reduction in Mean Absolute Percentage Error} over already present approaches (3MA, 6MA, SES).}
-\vspace{-3pt}
-\resumeItem{Developed an \textbf{end-to-end forecasting pipeline} encompassing data preprocessing, feature engineering, model selection with custom metrics, and Docker-based containerization for reproducible deployment across supply chain nodes.}
-    \vspace{-3pt}
-    \resumeItem{Built \textbf{AI agents} to automate analytical workflows:}
-    \vspace{-7pt}
-    \begin{itemize}[leftmargin=0.15in]
-      \item\small{Feature Engineering: domain-relevant features via RAG on internet/other sources (+5\% model performance)\vspace{-4pt}}
-      \item\small{Cross-Database Queries: natural-language queries across databases via a SQL + Python code-generation agentic workflow\vspace{-4pt}}
-      \item\small{Business Dashboards: automated KPI dashboards with intuitive visualizations\vspace{-2pt}}
-    \end{itemize}
-  \resumeItemListEnd
+  \resumeItem{Built early \textbf{agentic workflows for analytics}, including a natural-language-to-SQL/Python agent for cross-database queries and a RAG-based feature-engineering agent that proposed domain features from web sources (\textbf{5\% improvement in \(R^2\)}).}
+  \vspace{-3pt}
+  \resumeItem{Benchmarked \textbf{time series forecasting models} (SARIMA, Prophet, LSTM, TCN) for pharmaceutical demand, reducing MAPE by \textbf{90\%} versus existing moving-average and exponential-smoothing baselines.}
+\resumeItemListEnd
 \vspace{-5pt}
 \vspace{-5pt}
 %-----------PROJECTS-----------
 \section{Projects}
 \resumeSubHeadingListStart
   \resumeProjectHeading
-      {\textbf{AI for Navigation: Comparative Study of LLM Reasoning Strategies}}{Spring 2026}
-      \par\vspace{-6pt}{\small\textit{Advisor: Prof. Yinglun Zhu}}\par\vspace{-5pt}
+      {\textbf{Coding-Agent Memory: Evals \& Environments}}{}
       \resumeItemListStart
-        \resumeItem{Co-authored a controlled study comparing five LLM agent strategies (Reactive, ReAct, Chain-of-Thought, Tree-of-Thought, Buffer-of-Thought) for sequential decision-making in MiniGrid navigation tasks.}
-        \resumeItem{Designed a unified evaluation pipeline in Python around Qwen2.5-7B-Instruct with deterministic settings (20 episodes/environment, max 100 steps), and tracked success rate, exploration steps, and token usage.}
-        \resumeItem{Built the Buffer-of-Thought agent with structured output and reusable strategy templates (direct navigation, obstacle avoidance, lava crossing, recovery), plus safety checks for unsafe forward actions.}
-        \resumeItem{Demonstrated planning-performance trade-offs across increasing task difficulty: achieved up to \textbf{55\% success} on LavaGapS6 and \textbf{20\% success} on LavaCrossingS9N2, with Pareto analysis of accuracy vs. token cost.}
+        \resumeItem{Designed controlled experiments to study how coding agents retain and reuse experience, comparing selective memory sharing against random, share-all, and oracle baselines.}
+        \resumeItem{Evaluated memory selection by frontier models across coding-agent harnesses, revealing gaps between memory relevance, retrieval quality, and downstream task success.}
+      \resumeItemListEnd
+  \resumeProjectHeading
+      {\textbf{AI for Navigation: Comparative Study of LLM Reasoning Strategies}}{}
+      \resumeItemListStart
+        \resumeItem{Benchmarked five LLM agent reasoning strategies (Reactive, ReAct, CoT, ToT, Buffer-of-Thought) on MiniGrid navigation tasks using a unified Python evaluation pipeline with Qwen2.5-7B-Instruct.}
+        \resumeItem{Built the Buffer-of-Thought agent with reusable strategies and safety checks, reaching up to \textbf{55\% success} on LavaGapS6 and \textbf{20\%} on LavaCrossingS9N2, with Pareto analysis of success rate versus token cost.}
+      \resumeItemListEnd
+  \resumeProjectHeading
+      {\textbf{Reinforcement Learning for Evolving Agent Memory}}{}
+      \resumeItemListStart
+        \resumeItem{Designed and built a custom multi-session RL environment for training persistent-memory agents, simulating evolving facts, conflicting evidence, source reliability, temporal dependencies, and strict memory budgets.}
+        \resumeItem{Implemented \textbf{GRPO, RLOO, DPO, and rejection-sampling fine-tuning (RFT)} for memory policies, using a fixed LLM reader’s QA accuracy to score writes and comparing against prompted, rule-based, and oracle baselines.}
       \resumeItemListEnd
 \resumeSubHeadingListEnd
 \vspace{-15pt}
 % \vspace{-10pt}
 %-----------PROGRAMMING SKILLS-----------
 \section{Technical Skills}
-\begin{itemize}
-    [leftmargin=0.15in, label={}]
-    \small{\item{{\textbf{Languages:} C++, R, JavaScript, Python, Bash, Prolog, AWK, MIPS, Neo4J CQL, SQL, Sed, Lex, Yacc, \LaTeX}}}
-    \vspace{-5pt}\small{\item{{\textbf{Technologies:} Pandas, R, SQL, Power BI, NumPy, SciPy, MATLAB, PostgreSQL, React, Django, PyTorch, TensorFlow, MongoDB}}}
-    \vspace{-5pt}\small{\item{\textbf{Software:} Microsoft Excel, RStudio, DataGrip, Cursor, Docker, Git, PowerPoint, Word, Slack, Azure DevOps, Jira, Confluence}}
+\begin{itemize}[leftmargin=0.15in, label={}]
+    \small{\item{\textbf{Languages:} Python, SQL, C++, Bash, JavaScript, TypeScript, R}}
+    \vspace{-5pt}\small{\item{\textbf{ML \& Data:} PyTorch, TensorFlow, scikit-learn, pandas, NumPy, SciPy, PySpark, PostgreSQL, MongoDB, Power BI}}
+    \vspace{-5pt}\small{\item{\textbf{LLM Post-Training \& RL:} Transformers, Diffusers, TRL, PEFT, vLLM, Gymnasium, SFT, LoRA, PPO, GRPO, DPO}}
+    \vspace{-5pt}\small{\item{\textbf{Agents \& Evaluation:} Harbor, Valkyrie, AgentDojo, ToolEmu, OpenHands, Mini-SWE-Agent, OpenCode\\
+    LangGraph, MCP, RAG, OpenTelemetry, Ollama}}
+    \vspace{-5pt}\small{\item{\textbf{Systems \& APIs:} Linux, Docker, Apptainer, Modal, AWS S3, Git, GitHub Actions, pytest, FastAPI, REST APIs}}
 \resumeItemListEnd
  % \vspace{-12pt}
 \vspace{-5pt}
@@ -218,7 +221,6 @@
 % throughout Higher Secondary Education. \hfill \textit{2017-19}
 %     \item Secured International Rank 160 in International Mathematics Olympiad conducted by the Science Olympiad Foundation \hfill \textit{2015}
 %     \item Secured 10.0 CGPA and 98.20\% in AISSE examination conducted by the Central Board of Secondary Education \hfill \textit{2017}
-\end{itemize}
 \end{document}
 
 
